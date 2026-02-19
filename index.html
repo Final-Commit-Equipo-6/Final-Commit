@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoEnergía | El Futuro es Hoy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">EcoEnergía</div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Energía Limpia para un Mundo Mejor</h1>
+            <p>Transformamos la fuerza de la naturaleza en el motor de tu hogar.</p>
+            <button id="btn-info">Saber más</button>
+        </div>
+    </section>
+
+
+
+    <section id="servicios" class="services">
+        <h2>Nuestras Soluciones</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>Solar</h3>
+                <p>Paneles de alta eficiencia para máxima captura fotovoltaica.</p>
+            </div>
+            <div class="card">
+                <h3>Eólica</h3>
+                <p>Turbinas diseñadas para entornos urbanos y rurales.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contacto" class="contact-section">
+    <h2>Contáctanos</h2>
+    <p>¿Interesado en una auditoría energética gratuita? Déjanos tus datos.</p>
+    
+    <form id="contact-form">
+        <div class="form-group">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" placeholder="Tu nombre">
+            <span class="error-msg" id="error-nombre"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Correo Electrónico</label>
+            <input type="email" id="email" placeholder="ejemplo@correo.com">
+            <span class="error-msg" id="error-email"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+            <span class="error-msg" id="error-mensaje"></span>
+        </div>
+
+        <button type="submit" id="btn-enviar">Enviar Solicitud</button>
+        <p id="form-status"></p>
+    </form>
+</section>
+
+
+    <footer id="eqipo-6">
+        <p>&copy; 2026 Proyecto Final - Equipo 6. Hecho con 🌱 y código.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
